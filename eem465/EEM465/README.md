@@ -30,8 +30,7 @@
 ### Proje
 - Proje ile ilgili duyuru için [tıklayınız](proje/).
 - Proje yapma veya Final/Bütünleme sınavına girme tercihinizle ilgili formu doldurmak için [tıklayınız](https://forms.gle/5urR3mCpKdETRREp8). 
-- Tüm raporlar en geç 19.12.2026 Cumartesi günü yüklenmesi gerekmektedir. Aksi halde proje notunuz 50 puan üzerinden değerlendirilir.
-- Proje raporu ve kodları yükleme sayfası için [tıklayınız](https://forms.gle/56joMRALMf5LtPYXA).
+- Tüm raporlar en geç 19.12.2026 Cumartesi günü yüklenmesi gerekmektedir. Aksi halde proje notunuz 50 puan üzerinden değerlendirilir. Proje raporu ve kodları yükleme sayfası için [tıklayınız](https://forms.gle/56joMRALMf5LtPYXA).
 
 
 
